@@ -1,0 +1,163 @@
+/*  font-family: "Indie Flower", cursive; */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+/* quando clica no menu e ele manda para outra seccion fará de forma suave*/
+html {
+    scroll-behavior: smooth;
+}
+
+/* não aparece a barra de navegação scroll */
+body {
+    overflow-x: hidden;
+}
+
+header {
+    background-color: #4BB2F2;
+    color: white;
+    padding: 0 2%;
+    height: 120px;
+    display: grid;
+    align-items: center;
+}
+
+.container-header {
+    padding: 1% 1.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-header {
+    display: flex;
+    margin: 0 12px;
+    justify-content: space-between;
+    width: 400px;
+    align-items: center;
+}
+
+.logo-header a {
+    color: #011140;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    letter-spacing: 3px;
+    padding: 0 20px 5px 0px;
+    font-family: "Indie Flower", cursive;
+}
+
+.div-logo-img {
+    width: 50px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.button-list, .calc-button {
+    background-color: #011140;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 20px;
+    color: #4BB2F2;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 20px;
+
+    &:hover {
+        transform: scale(1.05);
+        transition-duration: 200ms;
+    }
+}
+
+.menu-link {
+    text-decoration: none;
+    color:#011140;
+    display: inline-block;
+    font-size: 20px;
+    line-height: 1.75rem;
+    cursor: pointer;
+}
+
+main{
+    background-color: #F2E2C4;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+.main-form{
+    padding: 10px;
+    margin: 0 auto;
+    gap: 20px;
+}
+.form-total{
+ font-size: 25px;
+ font-weight: bold;
+ justify-content: center;
+ align-items: center;
+}
+
+.input-total{
+    border: none;
+    width: 300px;
+    height: 35px;
+    margin: 10px 15px;
+    text-align: center;
+}
+
+.form-input,.form-debts,.form-total-partners, .form-auctioneer, .form-document{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 30px;
+}
+
+.form-select-div,.form-partner-1,.form-partner-2,.form-partner-3{
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 30px;
+}
+.footer{
+    background-color: #4BB2F2;
+    height: 200px;
+}
+
+
+@media screen and (max-width:950px) {
+    .logo-header a{
+        font-size: 20px;
+    }
+    .menu-list{
+        display: none;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .logo-header a{
+        font-size: 18px;
+    }
+    .menu-list{
+        display: none;
+    }
+}
